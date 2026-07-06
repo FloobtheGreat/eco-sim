@@ -56,3 +56,23 @@ class Ecosystem {
     }
 
 }
+
+function getRandomInt(max: number): number {
+    return Math.floor(Math.random() * max);
+}
+
+function generateAnimals(rabbits: number, foxes: number): Animal[] {
+    const animals: Animal[] = [];
+    for (let i = 0; i < rabbits; i++) {
+        const rb = new Animal('rabbit',{x: getRandomInt(20), y: getRandomInt(20) }, 10);
+        animals.push(rb);
+    }
+    for (let i = 0; i < foxes; i++) {
+        const fx = new Animal("fox",{x: getRandomInt(20), y: getRandomInt(20) }, 10);
+        animals.push(fx);
+    }
+    return animals;
+}
+
+
+console.log(generateAnimals(10, 3));
