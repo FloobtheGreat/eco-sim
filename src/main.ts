@@ -22,3 +22,37 @@ type Position = {
 
 type Species = "rabbit" | "fox";
 
+class Animal {
+    species: Species;
+    position: Position;
+    energy: number;
+
+    constructor(species: Species, position: Position, energy: number) {
+        this.species = species;
+        this.position = position;
+        this.energy = energy;
+    }
+}
+
+class Ecosystem {
+    readonly width: number;
+    readonly height: number;
+    animals: Animal[];
+    grass: Set<string>;
+
+    constructor(width: number, height: number, animals: Animal[], grass: Set<string>) {
+        this.width = width;
+        this.height = height;
+        this.animals = animals;
+        this.grass = grass;
+    }
+
+    step(): void {
+        //one turn
+    }
+
+    render(): void {
+        //print grid
+    }
+
+}
